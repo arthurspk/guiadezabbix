@@ -185,7 +185,7 @@
 O Zabbix vem investindo em pré-processamento e descoberta assistidos por IA (temas de destaque na Zabbix Summit e na Zabbix Conference Latam), e a comunidade — inclusive brasileira — já criou vários servidores MCP (Model Context Protocol) que conectam assistentes de IA direto à API do Zabbix, para consultar hosts, problemas e métricas em linguagem natural.
 
 - [mpeirone/zabbix-mcp-server](https://github.com/mpeirone/zabbix-mcp-server) — Servidor MCP completo para Zabbix, cobrindo 100% da API oficial, com modo somente leitura.
-- [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) — Servidor MCP com mais de 230 ferramentas sobre a API do Zabbix, com autenticação OAuth 2.1 e suporte a Claude, ChatGPT, VS Code e outros clientes MCP.
+- [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) — Servidor MCP com mais de 250 ferramentas sobre a API do Zabbix (Zabbix 5.0 a 8.0), com autenticação OAuth 2.1 e suporte a Claude, ChatGPT, VS Code e outros clientes MCP.
 - [initMAX/zabbix-ai-skills](https://github.com/initMAX/zabbix-ai-skills) — Fluxos de trabalho de IA prontos para monitoramento, administração e automação do Zabbix, construídos sobre o zabbix-mcp-server.
 - [Monzphere/zbxmcp](https://github.com/Monzphere/zbxmcp) — Servidor MCP nativo brasileiro para Zabbix com assistente de IA embutido, controle de acesso por papel (RBAC) e suporte a OpenAI, Anthropic, Gemini e Ollama.
 - [Monzphere (empresa brasileira de plugins e integrações para Zabbix)](https://monzphere.com/) — Mantenedora do zbxmcp, com plugins e integrações voltados à comunidade brasileira de Zabbix.
